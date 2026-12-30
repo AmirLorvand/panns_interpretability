@@ -1,0 +1,16 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS system files
+.DS_Store
+
+# Pretrained model and original implementation
+checkpoints/
+panns_source/
+
+# External dataset resources
+data/audio/
+data/esc50.csv
+data/audioset_labels.csv
